@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio – Maxence BONVALLOT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand border-bottom mb-4">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">Portfolio</a>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="projets.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contacts.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container my-4">
+      <div class="col-12 lg:col-8 mx-auto">
+        <h2 class="mb-4">Me contacter</h2>
+
+        <ul class="list-group mb-5 shadow-sm">
+          <li class="list-group-item">Email : maxence.bonvallot@example.com</li>
+          <li class="list-group-item">Téléphone : 06 12 34 56 78</li>
+        </ul>
+
+        <div class="card shadow-sm">
+          <div class="card-body p-6">
+            <h3 class="card-title h5 mb-4">Envoyer un message</h3>
+
+            <form action="#" method="get" class="row g-5">
+              <div class="col-12 md:col-6">
+                <label for="nom" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" />
+              </div>
+
+              <div class="col-12 md:col-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="nom@exemple.com" />
+              </div>
+
+              <div class="col-12">
+                <label for="arrondissement" class="form-label">Vous vivez dans l'arrondissement :</label>
+                <select class="form-control" name="arrondissement" id="arrondissement">
+                  <option value="1">1er</option>
+                  <option value="2">2ème</option>
+                  <option value="3">3ème</option>
+                  <option value="4">4ème</option>
+                  <option value="5">5ème</option>
+                  <option value="6">6ème</option>
+                  <option value="7">7ème</option>
+                  <option value="8">8ème</option>
+                  <option value="9">9ème</option>
+                  <option value="10">10ème</option>
+                  <option value="11">11ème</option>
+                  <option value="12">12ème</option>
+                  <option value="13">13ème</option>
+                  <option value="14">14ème</option>
+                  <option value="15">15ème</option>
+                  <option value="16">16ème</option>
+                  <option value="17">17ème</option>
+                  <option value="18">18ème</option>
+                  <option value="19">19ème</option>
+                  <option value="20">20ème</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Votre message..."></textarea>
+              </div>
+
+              <div class="col-12 md:col-6">
+                <label class="form-label d-block">Vous me contactez pour :</label>
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <input type="checkbox" class="check theme-primary" name="besoin" id="formation" />
+                  <label for="formation">Formation</label>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <input type="checkbox" class="check theme-primary" name="besoin" id="dev" />
+                  <label for="dev">Développement</label>
+                </div>
+              </div>
+
+              <div class="col-12 md:col-6">
+                <label class="form-label d-block">Vous êtes :</label>
+                <div class="d-inline-flex align-items-center gap-2 me-3">
+                  <input type="radio" class="radio theme-primary" name="situation" id="employe" />
+                  <label for="employe">Employé</label>
+                </div>
+                <div class="d-inline-flex align-items-center gap-2">
+                  <input type="radio" class="radio theme-primary" name="situation" id="chom" />
+                  <label for="chom">Chômeur</label>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn-solid theme-primary">Envoyer</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="container border-top py-3 mt-5 fg-3 text-center">
+      <p class="mb-0">&copy; Crédits Maxence BONVALLOT - 2026</p>
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  </body>
+</html>

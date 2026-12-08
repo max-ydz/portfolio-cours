@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  --bs-bg-body: #f2fbfc;
+  --bs-bg-1: #ffffff;
+  --bs-bg-2: #e5f4f6;
+  --bs-fg-body: #02163b;
+  --bs-fg-1: #02163b;
+  --bs-fg-2: #2d4063;
+  --bs-fg-3: #4e6284;
+  --bs-border-color: rgba(2, 22, 59, 0.14);
+  --bs-border-color-translucent: rgba(2, 22, 59, 0.14);
+  --bs-link-color: #9e5600;
+  --bs-link-hover-color: #f7980a;
+  --bs-primary-bg: #f7980a;
+  --bs-primary-fg: #9e5600;
+  --bs-primary-border: #f7980a;
+  --bs-primary-contrast: #02163b;
+  --bs-primary-focus-ring: rgba(247, 152, 10, 0.35);
+  --bs-btn-input-bg: #ffffff;
+  --bs-btn-input-fg: #02163b;
+  --bs-control-checked-bg: #f7980a;
+  --bs-control-checked-border-color: #f7980a;
+}
+
+.navbar {
+  background-color: #02163b;
+  --bs-navbar-color: #b7d2de;
+  --bs-navbar-hover-color: #f7980a;
+  --bs-navbar-active-color: #f7980a;
+  --bs-navbar-brand-color: #f2fbfc;
+  --bs-navbar-brand-hover-color: #f7980a;
+}
+
+.card,
+.list-group {
+  --bs-card-bg: #ffffff;
+  --bs-list-group-bg: #ffffff;
+}
+
+.table {
+  --bs-table-bg: #ffffff;
+  --bs-table-cell-padding-y: 0.75rem;
+  --bs-table-cell-padding-x: 1rem;
+}
+
+.table thead {
+  --bs-table-bg: #e5f4f6;
+  --bs-table-color: #02163b;
+}
